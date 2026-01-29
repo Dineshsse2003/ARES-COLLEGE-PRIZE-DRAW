@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grand Prize Draw</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Video -->
+<video id="bgVideo" autoplay muted loop playsinline>
+  <source src="./102436-660253854_small.mp4" type="video/mp4">
+</video>
+<!-- Lakshmi Background Layer -->
+<div id="lakshmiBg"></div>
+
+<!-- Side Devotional Images -->
+
+
+
+
+<button class="fullscreen" onclick="goFullscreen()">🔳 FULLSCREEN</button>
+  <button class="lang" onclick="toggleLang()">🌐 தமிழ்</button>
+
+
+<div class="container">
+  <h1 id="title">🎉 GRAND PRIZE DRAW 🎉</h1>
+
+
+  <div id="number" class="circle">?</div>
+
+  <button id="startBtn" onclick="startDraw()">START DRAW</button>
+
+  <h2 id="congrats">🎊 CONGRATULATIONS 🎊</h2>
+  <h3 id="winnerName"></h3>
+  <div id="ticketNo" class="ticket-no"></div>
+
+</div>
+
+
+<audio id="drum" src="drumroll.mp3"></audio>
+<audio id="cheer" src="drumroll.mp3"></audio>
+<script src="script.js"></script>
+
+</body>
+</html>
